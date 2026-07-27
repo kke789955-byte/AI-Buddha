@@ -22,7 +22,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "https://cities-nice-game-activists.trycloudflare.com/api/chat",
+        "https://desktop-52jpf8p.tail3df275.ts.net/api/chat",
         {
           method: "POST",
           headers: {
